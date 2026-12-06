@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://alcoria.fr"><img src="images/banniere.webp" width="100%" alt="alcoria, conseil et formation IA près d'Avignon"></a>
+  <a href="https://alcoria.fr"><img src="images/banniere.webp" width="100%" alt="Alcoria, conseil et formation IA près d'Avignon"></a>
 </p>
 
 <h3 align="center">On vient voir avec vous où l'IA fait vraiment gagner du temps</h3>
