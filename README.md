@@ -9,7 +9,8 @@ Ils viennent mot pour mot de la page d'accueil d'[alcoria.fr](https://alcoria.fr
 - `banniere.webp` : la scène `github-banniere` du studio 3D (`apps/site/src/3d/scenes/github-banniere.js` dans `alcoria.fr`), 8 s en boucle, 1600×500, avec le nom posé par-dessus.
 - Les quatre offres : les scènes `audit-carte`, `offre-formation`, `offre-outils`, `offre-suivi` du site, en boucle, 800×500.
 - `source/banniere-2560.jpg` : la bannière fixe en grand, pour d'autres usages (LinkedIn, présentation).
-- `source/avatar.png` : l'image de l'organisation (le symbole d'or sur nuit, scène `fusion-or`), à poser dans les réglages de l'organisation.
+- `source/avatar.png` : l'image de l'organisation, le logo en 3D noir sur fond blanc (posée dans les réglages de l'organisation et sur la page LinkedIn le 6 décembre 2026).
+- `source/logo-3d/` : le logo en 3D pour les comptes externes (avatars, variantes). Il sort de `apps/site/tools/logo-3d.js` dans `alcoria.fr` (`bun tools/logo-3d.js --export <dossier>`). Noir sur blanc pour l'usage courant, or sur nuit pour les bannières.
 
 ## Refaire la bannière
 Avec `alcoria.fr` et ce dépôt côte à côte :
